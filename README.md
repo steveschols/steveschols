@@ -1,0 +1,1 @@
+[![Angular Junior Certificate](https://img.shields.io/badge/Angular_Certified-Junior-DD0031?style=for-the-badge&logo=angular&logoColor=white&labelColor=7B1A1A)](https://certificates.dev/angular/certificates/a0bb35eb-9587-486b-a699-a7e1c3583254)
